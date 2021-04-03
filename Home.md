@@ -9,7 +9,11 @@ The goal of this project is to create a language which takes java's syntax and p
 Here are the actual utils for JDrom :
 
 Variables : 
+
 Expressions : 
+
 Functions : 
+
 If Statements : 
+
 For/While Statement : 
