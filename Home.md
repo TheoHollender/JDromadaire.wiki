@@ -8,4 +8,4 @@ The goal of this project is to create a language which takes java's syntax and p
 
 Here are the actual utils for JDrom :
 
-[Loops](https://github.com/MrThimote/JDromadaire/wiki/For---While) 
+[Loops](https://github.com/MrThimote/JDromadaire/wiki/Loops) 
