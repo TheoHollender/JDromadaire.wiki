@@ -18,7 +18,7 @@ for(var:iter) {
     ## Your code
 }
 
-This syntax isn't implemented but will be used to iterate your code over each data of iter.
+This syntax can be used when iter is for an example an array. If it is an array, it will result in looping on every object of the array.
 
 # While
 
