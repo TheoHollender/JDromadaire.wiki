@@ -87,6 +87,7 @@ returns "0 1 3 4"
 Like the break, you can give parameters to the continue. The first parameter is the id of the loop. For an example if you set the first parameter x to 5, this will break 4 loops and will continue the 5th. The second parameter is the number of jump, this means the count of times you will execute the advance expression in a for loop before continuing normally.
 
 For an example, 
+
 for(i = 0; i < 5; i = i + 1) {
 
     if (i == 2) {
