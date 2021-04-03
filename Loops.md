@@ -62,11 +62,11 @@ This means that if you have two loops :
 
 for (i = 0; i < x; i = i + 1) {
 
-   for (j = 0; j < y; j = j + 1) {
+    for (j = 0; j < y; j = j + 1) {
 
-       break(2)
+        break(2)
 
-   }
+    }
 
 }
 
