@@ -2,11 +2,11 @@
 
 ## Base syntax
 
-`for(var = 0; var < n; var = var + 1) {
+for(var = 0; var < n; var = var + 1) {
 
     ## Your code
 
-}`
+}
 
 This syntax is the base syntax in informatic, it uses first a set expression, here "var = 0", a comparate expression, here "var < n", and an advance expression at the end of each iteration, here "var = var + 1"
 
@@ -14,21 +14,19 @@ It will run your code while the comparate expression returns true.
 
 ## Iterator syntax
 
-`for(var:iter) {
+for(var:iter) {
     ## Your code
-}`
-
-
+}
 
 This syntax isn't implemented but will be used to iterate your code over each data of iter.
 
 # While
 
-`while(true) {
+while(true) {
 
     ## Your code
 
-}`
+}
 
 So this syntax is not implemented. Your code will run while the expression gives you a true, here "true".
 
