@@ -58,6 +58,16 @@ returns "0 1"
 
 As a dev, you may have already tryed to do double or triple break, but to do this, there is a syntax in Drom to do it : you can do break(x) to break x times. But you can not break with a variable, it is always a known number like 1,2,3...
 
+This means that if you have two loops : 
+
+for (i = 0; i < x; i = i + 1) {
+   for (j = 0; j < y; j = j + 1) {
+       break(2)
+   }
+}
+
+The break(2) will break both loops
+
 ## Continue
 
 ### Base Continue
