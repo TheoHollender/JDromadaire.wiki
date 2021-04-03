@@ -3,7 +3,9 @@
 ## Base syntax
 
 `for(var = 0; var < n; var = var + 1) {
+
     ## Your code
+
 }`
 
 This syntax is the base syntax in informatic, it uses first a set expression, here "var = 0", a comparate expression, here "var < n", and an advance expression at the end of each iteration, here "var = var + 1"
@@ -23,7 +25,9 @@ This syntax isn't implemented but will be used to iterate your code over each da
 # While
 
 `while(true) {
+
     ## Your code
+
 }`
 
 So this syntax is not implemented. Your code will run while the expression gives you a true, here "true".
@@ -39,10 +43,15 @@ You can launch a base break by doing "break". This will break the loop in which 
 For an example, this code
 
 for(i = 0; i < 5; i = i + 1) {
+
     if (i == 2) {
+
         break;
+
     }
+
     print(i);
+
 }
 
 returns "0 1"
@@ -60,10 +69,15 @@ You can launch a base continue by doing "continue". This will stop the actual it
 For an example, this code
 
 for(i = 0; i < 5; i = i + 1) {
+
     if (i == 2) {
+
         continue;
+
     }
+
     print(i);
+
 }
 
 returns "0 1 3 4"
@@ -74,10 +88,15 @@ Like the break, you can give parameters to the continue. The first parameter is 
 
 For an example, 
 for(i = 0; i < 5; i = i + 1) {
+
     if (i == 2) {
+
         continue(1,2);
+
     }
+
     print(i);
+
 }
 
 returns "0 1 4". Here, it has jumped two times the loop while launching "i = i + 1".
